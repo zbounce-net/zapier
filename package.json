@@ -1,0 +1,20 @@
+{
+  "name": "ZBounce",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "jest --testTimeout 10000"
+  },
+  "jest": {
+    "globalSetup": "./test/setup.js"
+  },
+  "dependencies": {
+    "zapier-platform-core": "18.0.7"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3",
+    "jest": "^29.6.0"
+  },
+  "private": true,
+  "main": "index.js"
+}
